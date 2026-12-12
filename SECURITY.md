@@ -9,7 +9,7 @@ the privacy of the Hugging Face Space it runs on.
 **Keep the Space private, and keep its storage bucket private.** A public Space
 hands anyone a terminal; a public bucket exposes everything the agents saved,
 including credentials.
-
+[[Author:Alifsamad_30]]
 The app defends this itself with a privacy lock (details in
 [docs/privacy-lock.md](docs/privacy-lock.md)): it verifies the Space and every
 mounted bucket against the Hub once a minute and serves its privileged API only
